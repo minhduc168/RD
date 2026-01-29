@@ -204,10 +204,13 @@ Module Quản lý phòng họp hỗ trợ quản lý phòng họp, đặt lịch
 ## 6. Sơ đồ Use case, class diagram
 - Use case:
   <p align="center">
-        <img src="images/usecase." alt="Gợi ý từ" width="800"/>
+        <img src="images/usecase.png" alt="Gợi ý từ" width="800"/>
     </p>
 
 - Class diagram:
+  <p align="center">
+        <img src="images/class_diagram.png" alt="Gợi ý từ" width="800"/>
+    </p>
 
 ## 📝 7. License
 
