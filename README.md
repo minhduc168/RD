@@ -113,6 +113,7 @@ Module Quản lý nhân sự hỗ trợ quản lý toàn bộ thông tin nhân s
 <p align="center">
         <img src="images/quanlynhansu.jpg" alt="Gợi ý từ" width="800"/>
     </p>
+    
 - Quản lý nhân viên:
   
   Lưu trữ thông tin cá nhân: mã nhân viên, họ tên, ngày sinh, quê quán, email
@@ -148,24 +149,29 @@ Module Quản lý tài sản giúp doanh nghiệp quản lý, theo dõi và ki�
 <p align="center">
         <img src="images/quanlytaisan.jpg" alt="Gợi ý từ" width="800"/>
     </p>
-- Quản lý danh mục tài sản
+    
+- Quản lý danh mục tài sản:
+
   Lưu trữ thông tin tài sản: mã tài sản, tên tài sản, loại tài sản
 
   Phân loại tài sản (thiết bị văn phòng, thiết bị CNTT, nội thất,…)
   
-- Quản lý trạng thái tài sản
+- Quản lý trạng thái tài sản:
+  
   Theo dõi trạng thái: đang sử dụng, chưa sử dụng, bảo trì, hỏng
 
   Cập nhật tình trạng tài sản theo thời gian thực
   
-- Quản lý mượn, trả tài sản
+- Quản lý mượn, trả tài sản:
+  
   Ghi nhận thông tin nhân viên mượn tài sản
 
   Theo dõi thời gian mượn, thời gian trả
 
   Hỗ trợ kiểm soát trách nhiệm sử dụng tài sản
   
-- Thông kê và báo cáo
+- Thông kê và báo cáo:
+  
   Thống kê số lượng tài sản theo loại và trạng thái
 
   Hỗ trợ đánh giá hiệu quả khai thác tài sản doanh nghiệp
@@ -175,7 +181,8 @@ Module Quản lý phòng họp hỗ trợ quản lý phòng họp, đặt lịch
 <p align="center">
         <img src="images/quanlyphonghop.jpg" alt="Gợi ý từ" width="800"/>
     </p>
-- Quản lý phòng họp:
+
+- Quản lý phòng hop:
   Quản lý thông tin phòng họp: tên phòng, vị trí, sức chứa
 
   Theo dõi trạng thái phòng: rảnh, đang sử dụng, bảo trì
@@ -183,6 +190,7 @@ Module Quản lý phòng họp hỗ trợ quản lý phòng họp, đặt lịch
   Thống kê số lần và tổng thời gian sử dụng phòng
   
 - Quản lý đặt/mượn phòng:
+  
   Tạo yêu cầu mượn phòng theo khung thời gian cụ thể
 
   Ghi nhận người tổ chức, số lượng người tham gia, mục đích sử dụng
@@ -190,11 +198,13 @@ Module Quản lý phòng họp hỗ trợ quản lý phòng họp, đặt lịch
   Theo dõi trạng thái yêu cầu: chờ duyệt, đã duyệt, hủy
 
 - Phê duyệt và phân quyền:
+  
   Cho phép phê duyệt hoặc từ chối yêu cầu mượn phòng
 
   Hỗ trợ tự động phê duyệt theo phân quyền người dùng
   
 - Thống kê sử dụng phòng họp:
+  
   Biểu đồ thống kê thời gian sử dụng theo ngày, tháng
 
   So sánh mức độ sử dụng giữa các phòng họp
