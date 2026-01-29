@@ -110,8 +110,11 @@ Người sử dụng truy cập theo đường dẫn _http://localhost:8069/_ đ
 
 ### 5.1. Module quản lý nhân sự
 Module Quản lý nhân sự hỗ trợ quản lý toàn bộ thông tin nhân sự và cơ cấu tổ chức của doanh nghiệp, giúp theo dõi quá trình làm việc và phân công nhân sự một cách hiệu quả.
+<p align="center">
+        <img src="images/quanlynhansu.jpg" alt="Gợi ý từ" width="800"/>
+    </p>
 - Quản lý nhân viên:
-  [hình ảnh]
+  
   Lưu trữ thông tin cá nhân: mã nhân viên, họ tên, ngày sinh, quê quán, email
 
   Tự động tính tuổi dựa trên ngày sinh
@@ -119,7 +122,7 @@ Module Quản lý nhân sự hỗ trợ quản lý toàn bộ thông tin nhân s
   Liên kết với lịch sử công tác của từng nhân viên
   
 - Quản lý phòng ban:
-  [hình ảnh]
+  
   Quản lý danh sách phòng ban theo mã và tên
 
   Hỗ trợ tổ chức cơ cấu doanh nghiệp
@@ -127,13 +130,13 @@ Module Quản lý nhân sự hỗ trợ quản lý toàn bộ thông tin nhân s
   Gán nhân viên vào phòng ban tương ứng
   
 - Quản lý chức vụ:
-  [hình ảnh]
+  
   Quản lý các chức danh trong doanh nghiệp (Giám đốc, Trưởng phòng, Nhân viên, Kỹ sư,…)
 
   Liên kết chức vụ với lịch sử công tác
   
 - Quản lý lịch sử công tác:
-  [hình ảnh]
+  
   Theo dõi quá trình làm việc của nhân viên theo từng giai đoạn
 
   Lưu thông tin phòng ban, chức vụ, thời gian bắt đầu – kết thúc
@@ -142,6 +145,9 @@ Module Quản lý nhân sự hỗ trợ quản lý toàn bộ thông tin nhân s
 
 ### 5.2. Module quản lý tài sản
 Module Quản lý tài sản giúp doanh nghiệp quản lý, theo dõi và kiểm soát các tài sản phục vụ hoạt động nội bộ, đảm bảo sử dụng hiệu quả và minh bạch.
+<p align="center">
+        <img src="images/quanlytaisan.jpg" alt="Gợi ý từ" width="800"/>
+    </p>
 - Quản lý danh mục tài sản
   Lưu trữ thông tin tài sản: mã tài sản, tên tài sản, loại tài sản
 
@@ -166,6 +172,9 @@ Module Quản lý tài sản giúp doanh nghiệp quản lý, theo dõi và ki�
   
 ### 5.3. Module quản lý phòng họp
 Module Quản lý phòng họp hỗ trợ quản lý phòng họp, đặt lịch và theo dõi việc sử dụng phòng họp trong doanh nghiệp một cách trực quan và thuận tiện.
+<p align="center">
+        <img src="images/quanlyphonghop.jpg" alt="Gợi ý từ" width="800"/>
+    </p>
 - Quản lý phòng họp:
   Quản lý thông tin phòng họp: tên phòng, vị trí, sức chứa
 
@@ -194,7 +203,9 @@ Module Quản lý phòng họp hỗ trợ quản lý phòng họp, đặt lịch
 
 ## 6. Sơ đồ Use case, class diagram
 - Use case:
-  <img width="855" height="590" alt="Ảnh chụp màn hình 2026-01-29 024110" src="https://github.com/user-attachments/assets/038584bf-dc1f-449f-aee4-6151149f270d" />
+  <p align="center">
+        <img src="images/usecase." alt="Gợi ý từ" width="800"/>
+    </p>
 
 - Class diagram:
 
